@@ -4,7 +4,7 @@
 
 <h1 align="center">Delivery Rush 🛵</h1>
 
-<h3 align="center">by Priel Krishtl</h3>
+<h3 align="center">by Priel Krishtal</h3>
 
 <p align="center">
   A 3-lane obstacle-dodging game for Android, written in Kotlin.<br>
@@ -44,9 +44,15 @@
 
 ---
 
-## 🎥 Video
+## 🔄 Activity Lifecycle
 
-[Watch the gameplay video](VIDEO_LINK_HERE)
+Only the callbacks the game needs are overridden:
+
+| Callback | What happens |
+|---|---|
+| `onCreate` | Load the layout, find the views, create the `GameManager`, connect the buttons |
+| `onStart` | The screen is visible → the game loop starts |
+| `onStop` | The screen is hidden (Home, another app, screen off) → the game loop stops, so nothing runs in the background |
 
 ---
 
