@@ -2,4 +2,6 @@
 <resources>
     <string name="crash_message">התנגשות! 💥</string>
     <string name="game_over_message">המשחק נגמר! מתחיל סיבוב חדש 🔄</string>
+    <string name="move_left">זוז שמאלה</string>
+    <string name="move_right">זוז ימינה</string>
 </resources>
